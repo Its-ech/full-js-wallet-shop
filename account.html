@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" href="images/dark pixel.jpg" type="image/jpg">
+  <title>فروشگاه آموزشی</title>
+  <link id="theme-style" rel="stylesheet" href="css/styles.css"/>
+  <link id="dashboard-style" rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <h1>Dark Pixel </h1>
+      <nav>
+          <ul id="nav-links">
+            <li><a href="CartPage.html">سبد خرید</a></li>
+            <li><a href="index.html">صفحه اصلی</a></li>
+            <li><a href="carts.html">دوره‌ها</a></li>
+            <li><a href="contact.html">تماس با ما</a></li>
+            <li id="auth-link"><a href="login.html">ورود/ثبت نام</a></li>
+          </ul>
+
+      </nav>
+    </div>
+  </header>
+
+  <!-- قسمت داشبورد -->
+  <aside class="user-dashboard" id="userDashboard" style="display: none;">
+    <div class="user-dashboard" id="dashboardMenu">
+      <h3 id="dashboardToggle">داشبورد من ▾</h3>
+      <ul class="dashboard-menu show">
+        <li><a class="dashboard-link" href="account.html"><i class="fas fa-user"></i> اطلاعات حساب</a></li>
+        <li><a class="dashboard-link" href="receipt.html"><i class="fas fa-receipt"></i> تراکنش‌ها</a></li>
+        <li><a class="dashboard-link" href="wallet.html"><i class="fas fa-wallet"></i> کیف‌پول</a></li>
+        <li><a class="dashboard-link" href="stting.html"><i class="fas fa-cog"></i> تنظیمات</a></li>
+        <li><a class="dashboard-link" href="#"><i class="fas fa-sign-out-alt"></i> خروج از حساب</a></li>
+      </ul>
+    </div>    
+  </aside>
+  
+  <!-- محتوای اصلی -->
+  <main class="container">
+    <section class="account-info">
+        <h2>اطلاعات حساب کاربری</h2>
+        <div class="account-details">
+          <p><strong>نام:</strong> <span id="userName">در حال بارگذاری...</span></p>
+          <p><strong>ایمیل:</strong> <span id="userEmail">در حال بارگذاری...</span></p>
+          <p><strong>شماره تماس:</strong> <span id="userPhone">در حال بارگذاری...</span></p>
+        </div>
+      </section>
+    <section class="account-info">
+        <h2>لیست دوره های خریداری شده</h2>
+      </section>
+      
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 فروشگاه. تمامی حقوق محفوظ است.</p>
+  </footer>
+<script src="js/auth.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

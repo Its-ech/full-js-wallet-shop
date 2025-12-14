@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" href="images/dark pixel.jpg" type="image/jpg">
+  <title>Dark Pixel</title>
+  <link id="theme-style" rel="stylesheet" href="css/styles.css"/>
+  <link id="dashboard-style" rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <h1>Dark Pixel </h1>
+      <nav>
+          <ul id="nav-links">
+            <li><a href="CartPage.html">سبد خرید</a></li>
+            <li><a href="index.html">صفحه اصلی</a></li>
+            <li><a href="carts.html">دوره‌ها</a></li>
+            <li><a href="contact.html">تماس با ما</a></li>
+            <li id="auth-link"><a href="login.html">ورود/ثبت نام</a></li>
+          </ul>
+
+      </nav>
+    </div>
+  </header>
+
+  <!-- قسمت داشبورد -->
+  <aside class="user-dashboard" id="userDashboard" style="display: none;">
+    <div class="user-dashboard" id="dashboardMenu">
+      <h3 id="dashboardToggle">داشبورد من ▾</h3>
+      <ul class="dashboard-menu show">
+        <li><a class="dashboard-link" href="account.html"><i class="fas fa-user"></i> اطلاعات حساب</a></li>
+        <li><a class="dashboard-link" href="receipt.html"><i class="fas fa-receipt"></i> تراکنش‌ها</a></li>
+        <li><a class="dashboard-link" href="wallet.html"><i class="fas fa-wallet"></i> کیف‌پول</a></li>
+        <li><a class="dashboard-link" href="stting.html"><i class="fas fa-cog"></i> تنظیمات</a></li>
+        <li><a class="dashboard-link" href="#"><i class="fas fa-sign-out-alt"></i> خروج از حساب</a></li>
+      </ul>
+    </div>    
+  </aside>
+  
+  <!-- محتوای اصلی -->
+  <main class="container">
+    <section class="hero" id="hero-section">
+      <h2>#</h2>
+      <p>#</p>
+    </section>
+
+    <section class="courses">
+      <h3>دوره‌های محبوب</h3>
+      <div class="course-list">
+
+        <a href="pack1.html" class="course-card">
+          <div class="course-image">
+            <img src="images/js.png" alt="دوره اول">
+          </div>
+          <div class="course-info">
+            <h3>دوره جاوااسکریپت</h3>
+            <p>یادگیری اصولی JS با پروژه عملی</p>
+          </div>
+          <div class="course-hover">
+            <p>هزینه: 1300 هزار تومان</p>
+            <p>⭐️⭐️⭐️⭐️☆ (۴.۰)</p>
+          </div>
+        </a>
+
+        <a href="pack4.html" class="course-card">
+          <div class="course-image">
+            <img src="images/react.png" alt="دوره دوم">
+          </div>
+          <div class="course-info">
+            <h3>react.js</h3>
+            <p>از مقدماتی تا سطح پیشرفته</p>
+          </div>
+          <div class="course-hover">
+            <p>هزینه: 999 هزار تومان</p>
+            <p>⭐️⭐️⭐️⭐️⭐️ (۵.۰)</p>
+          </div>
+        </a>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 فروشگاه. تمامی حقوق محفوظ است.</p>
+  </footer>
+<script src="js/auth.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/dark pixel.jpg" type="image/jpg">
+    <title>داشبورد</title>
+    <link id="theme-style" rel="stylesheet" href="css/styles.css"/>
+    <link id="dashboard-style" rel="stylesheet" href="css/dashboard.css" />
+  </head>
+<body>
+    <!-- header -->
+     <header>
+        <div class="nav-container">
+            <h1>داشبورد کاربری</h1>
+            <nav>
+                <ul id="nav-container">
+                    <li><span id="welcome-user">خوش امدید</span></li>
+                    <li><a href="#" id="logout-btn">خروج</a></li>
+                </ul>
+            </nav>
+        </div>
+     </header>
+     <!-- محتوای داشبورد -->
+      <main class="logout-btn">
+        <aside class="user-dashboard" id="userDashboard" style="display: none;">
+            <h3>داشبورد من</h3>
+            <ul>
+              <li><a href="#">اطلاعات حساب</a></li>
+              <li><a href="#">تراکنش‌ها</a></li>
+              <li><a href="#">کیف پول</a></li>
+              <li><a href="#">تنظیمات</a></li>
+              <li><a href="#" onclick="logoutUser()">خروج از حساب</a></li>
+            </ul>
+          </aside>
+          
+        <!-- محتوا -->
+         <section class="dashboard-content" id="content-area">
+            <h2>از منو کنار بخش مورد نظر را انتخاب کنید</h2>
+         </section>
+      </main>
+      <script src="js/auth.js"></script>
+      <script src="js/dashboard.js"></script>
+</body>
+</html>
